@@ -1,0 +1,61 @@
+ *{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#ecc4c4;}
+
+header{
+    background:rgb(189, 125, 125);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+}
+header h1{ color:#ff3f6c; }
+nav a{ margin:0 12px;text-decoration:none;font-weight:bold;color:#333;cursor:pointer; }
+nav a:hover{ color:#ff3f6c; }
+
+.section{display:none;padding:40px;}
+.active{display:block;}
+
+.home{
+    height:300px;
+    background:url("https://images.unsplash.com/photo-1521334884684-d80222895322");
+    background-size:cover;
+    color:rgb(217, 148, 148);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.products{
+    display:grid;
+    background-size: auto;
+    color: aqua;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+.card{
+    background:rgb(235, 213, 213);
+    padding:15px;
+    color: #ca3457;
+    border-radius:5px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(59, 58, 58, 0.1);
+}
+.card img{ width:100%; height:230px; object-fit:contain; }
+.card h3{ margin:10px 0; }
+.card button{ 
+    padding:8px 15px; border:none; background:#ff3f6c; color:rgb(252, 249, 86); cursor:pointer; margin-top:25px;
+}
+
+table{ 
+    width:100%; border-collapse:collapse; margin-top:20px;
+}
+th,td{ padding:10px; border-bottom:1px solid #ccc; text-align:center; }
+.total{ margin-top:15px; font-size:18px; font-weight:bold; }
+.box{ background:white; padding:30px; border-radius:5px; max-width:600px; }
+input,textarea{ width:100%; padding:10px; margin:10px 0; }
+button{ padding:10px 20px; background:#ff3f6c; color:white; border:none; cursor:pointer; }
